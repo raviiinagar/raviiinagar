@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Ravi Shankar Nagar: backend systems and applied machine learning">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+  <rect width="1200" height="280" rx="18" fill="url(#g)"/>
+  <g stroke="#818cf8" stroke-opacity=".45" stroke-width="2">
+    <path d="M880 70 990 45M880 70 990 140M880 140 990 45M880 140 990 140M880 140 990 235M880 210 990 140M880 210 990 235M990 45 1100 95M990 140 1100 95M990 140 1100 185M990 235 1100 185"/>
+  </g>
+  <g fill="#a5b4fc"><circle cx="880" cy="70" r="9"/><circle cx="880" cy="140" r="9"/><circle cx="880" cy="210" r="9"/><circle cx="990" cy="45" r="9"/><circle cx="990" cy="140" r="9"/><circle cx="990" cy="235" r="9"/></g>
+  <g fill="#fb923c"><circle cx="1100" cy="95" r="11"/><circle cx="1100" cy="185" r="11"/></g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="138" font-size="58" font-weight="700" fill="#fff">Ravi Shankar Nagar</text>
+    <text x="66" y="188" font-size="27" fill="#c7d2fe">Backend systems and applied machine learning</text>
+  </g>
+</svg>
