@@ -48,7 +48,6 @@ Final-year Electronics and Communication Engineering undergraduate at IIIT Kota.
 | Project | What it does | Built with |
 |---|---|---|
 | [accident-blackspots-eb](https://github.com/raviiinagar/accident-blackspots-eb) | Ranks road accident blackspots in Virginia and tests the ranking on later years | pandas, statsmodels, scikit-learn |
-| [medintel-pipeline](https://github.com/raviiinagar/medintel-pipeline) | Cleans and classifies healthcare data and shows the results in a dashboard | Kedro, scikit-learn, Streamlit |
 | [folio](https://github.com/raviiinagar/folio) | Turns a PDF resume into a portfolio website in a single HTML file | Python, FastAPI, PyMuPDF |
 
 ## Open source
